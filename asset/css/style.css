@@ -57,6 +57,7 @@ h1{
 .boxheader{
     padding: 20px 30px;
     border-bottom: var(--bol-primary);
+    margin-bottom: 5px;
 }
 
 .boxfooter{
@@ -71,6 +72,7 @@ button{
 
 .bluetab{
     color: white;
+    border-collapse: collapse;
     background-color: var(--bol-primary-dark);
 
 }
@@ -124,5 +126,60 @@ ul{
     font-size: 10px;
     text-align: center;
     line-height: 15px;
+    vertical-align: middle;
+}
+
+ /*badge
+    font-size: 10px;
+    border-radius: 10px;
+    padding: 5px 10px;
+    vertical-align: middle;*/
+
+
+.bg-blue{
+    background-color: var(--bol-primary-dark);
+    font-size: 10px;
+    border-radius: 10px;
+    padding: 5px 10px;
+    vertical-align: middle;
+}
+
+.bg-violet{
+    background-color: var(--bol-light);
+    font-size: 10px;
+    border-radius: 10px;
+    padding: 5px 10px;
+    vertical-align: middle;
+}
+
+.bg-green{
+    background-color: var(--bol-main);
+    font-size: 10px;
+    border-radius: 10px;
+    padding: 5px 10px;
+    vertical-align: middle;
+}
+
+.bg-orange{
+    background-color: var(--bol-plus);
+    font-size: 10px;
+    border-radius: 10px;
+    padding: 5px 10px;
+    vertical-align: middle;
+}
+
+.bg-pink{
+    background-color: var(--bol-primary-light);
+    font-size: 10px;
+    border-radius: 10px;
+    padding: 5px 10px;
+    vertical-align: middle;
+}
+
+.bg-olive{
+    background-color: var(--bol-dark);
+    font-size: 10px;
+    border-radius: 10px;
+    padding: 5px 10px;
     vertical-align: middle;
 }
