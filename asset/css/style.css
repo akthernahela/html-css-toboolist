@@ -1,0 +1,128 @@
+:root{
+    --bol-primary: #e5e7e9;
+    --bol-primary-dark: #47adf1;
+    --bol-primary-light: #d863a1;
+    --bol-light: #9c72e4;
+    --bol-dark: #b0c926;
+    --bol-main: #64c0a9;
+    --bol-plus: #f29e33;
+}
+
+/*corpo-pag*/
+
+body{
+    border: 0;
+    margin: 0;
+    background-color: var(--bol-primary);
+    font-family: "Lato", sans-serif;
+}
+
+/*intestazione*/
+
+header{
+    background-color: white;
+    height: 70px;
+    line-height: 70px;
+    padding-left: 20px;
+    margin-bottom: 30px;
+}
+
+.logo {
+    height: 50px;
+    vertical-align: middle;
+}
+
+h1{
+    vertical-align: middle;
+    display: inline;
+    strong{
+        font-size: 2rem;
+    }
+}
+
+/*contesto_principale*/
+
+.container{
+    width: 50%;
+    margin: 0 auto;
+}
+
+.box{
+    background-color: white;
+    border-radius: 5px;
+    border-color: var(--bol-primary);
+
+}
+
+.boxheader{
+    padding: 20px 30px;
+    border-bottom: var(--bol-primary);
+}
+
+.boxfooter{
+    padding: 20px 30px;
+    border-bottom: var(--bol-primary);
+}
+button{
+    border-radius: 5px;
+    border: 1px solid transparent;
+    padding: 5px 10px;
+}
+
+.bluetab{
+    color: white;
+    background-color: var(--bol-primary-dark);
+
+}
+.whitetab{
+    border-color: var(--bol-primary);
+    color: var(--bol-primary);
+    background-color: white;
+}
+
+h3{
+    margin-top: 30px;
+}
+
+ul{
+    list-style-type: none;
+}
+.newtask-item{
+    height: 40px;
+    line-height: 40px;
+}
+
+.newtask{
+    padding: 0;
+}
+
+.newtask-status{
+    color: rgb(2, 255, 2);
+    border: 1px solid;
+    border-color: rgb(2, 255, 2);
+    border-radius: 50%;
+    width: 15px;
+    height: 15px;
+    display: inline-block;
+    font-size: 10px;
+    text-align: center;
+    line-height: 15px;
+    vertical-align: middle;
+}
+
+.newtask-text{
+    vertical-align: middle;
+}
+.newtask-not{
+    color: rgb(255, 2, 2);
+    border: 1px solid;
+    border-color: rgb(255, 2, 2);
+    border-radius: 50%;
+    width: 15px;
+    height: 15px;
+    display: inline-block;
+    font-size: 10px;
+    text-align: center;
+    line-height: 15px;
+    vertical-align: middle;
+}
